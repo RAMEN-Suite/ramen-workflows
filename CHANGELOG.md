@@ -2,6 +2,8 @@
 
 All notable changes to this project are documented here.
 
+## [0.2.15](https://github.com/RAMEN-Suite/ramen-workflows/compare/v0.2.14...v0.2.15) (2026-12-21)
+
 ## [0.2.14](https://github.com/RAMEN-Suite/ramen-workflows/compare/v0.2.13...v0.2.14) (2026-12-14)
 
 ## [0.2.13](https://github.com/RAMEN-Suite/ramen-workflows/compare/v0.2.12...v0.2.13) (2026-11-30)
